@@ -1,12 +1,12 @@
 {
-  "version": "2026-11-10",
-  "refreshedAt": "2026-11-10T16:19:23.462Z",
+  "version": "2026-11-17",
+  "refreshedAt": "2026-11-17T00:33:29.088Z",
   "cycles": [
     "2023-2024",
     "2025-2026"
   ],
-  "people": 700557,
+  "people": 707221,
   "states": 61,
-  "etag": "fec-2026-11-10-700557",
+  "etag": "fec-2026-11-17-707221",
   "source": "FEC bulk individual contributions"
 }
