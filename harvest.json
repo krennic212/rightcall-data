@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-08",
-  "refreshedAt": "2026-12-08T04:44:10.749Z",
+  "version": "2026-12-15",
+  "refreshedAt": "2026-12-15T12:40:53.226Z",
   "note": "Shard manifest. Donor rows live in states/{ST}.json.",
   "states": "states/{ST}.json",
   "committees": "committees.json",
   "meta": "harvest-meta.json",
-  "people": 712187
+  "people": 713309
 }
